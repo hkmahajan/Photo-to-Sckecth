@@ -1,0 +1,6 @@
+flask>=2.0
+opencv-python
+pillow
+numpy
+python-dotenv
+pytest

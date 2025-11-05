@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Photo → Sketch</title>
+    <style>
+      body { font-family: Arial, Helvetica, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; }
+      .card { border: 1px solid #ddd; padding: 20px; border-radius: 6px; }
+      input[type=file] { display:block; margin-bottom: 12px; }
+      button { padding: 10px 16px; }
+    </style>
+  </head>
+  <body>
+    <h1>Photo → Sketch</h1>
+    <div class="card">
+      <form method="post" enctype="multipart/form-data">
+        <label for="photo">Choose a photo (jpg/png):</label>
+        <input id="photo" name="photo" type="file" accept="image/*" required />
+        <button type="submit">Convert to Sketch</button>
+      </form>
+      <p style="margin-top:12px; color:#555;">After submitting, the browser will download a file called <code>sketch.png</code>.</p>
+      <p style="font-size:0.9em; color:#666;">Notes: This uses a fast local OpenCV-based pencil-sketch filter. For higher-quality AI-based sketches you can integrate a model (instructions in README).</p>
+    </div>
+  </body>
+</html>
